@@ -42,10 +42,6 @@ See Ultravox in action on our [demo page](https://demo.ultravox.ai). You can bui
 
 Join us on our Discord server [here](https://discord.gg/Qw6KHxv8YB).
 
-### Jobs
-
-If you're interested in working on Ultravox fulltime, we're hiring! Check out our jobs page [here](https://careers.fixie.ai).
-
 ### Inference Server
 
 You can try out Ultravox using your own audio content (as a WAV file) by spinning up an Ultravox instance on our partner, BaseTen: [https://www.baseten.co/library/ultravox/](https://www.baseten.co/library/ultravox/). They offer free credits to get started.
